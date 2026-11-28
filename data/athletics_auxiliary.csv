@@ -1,0 +1,123 @@
+fiscal_year,source_id,source_pdf_page,source_url,basis,currency,schedule,source_line,kind,line_item,amount_usd,scope
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,38,reported,Room and Apartment Rentals,0.0,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,39,reported,Food Sales,0.0,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,40,reported,Other,9038522.81,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,41,reported,Commissions & Royalties,169685.41,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,42,reported,Private Gifts,3681803.09,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,43,reported,Club Memberships,0.0,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,44,reported,Tuition and Fees Allocated,8367930.25,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,45,reported,Total Revenues,21257941.56,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,50,reported,Cost of Goods Sold,0.0,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,51,reported,Salary,6187610.36,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,52,reported,Wages,593694.07,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,53,reported,Fringe Benefits,1853870.01,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,54,reported,Travel Expenses,2942689.94,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,55,reported,Contractual Services,9255602.27,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,56,reported,Commodities,1682170.36,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,57,reported,Capital Non Equipment,102546.87,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,58,reported,Total Expenditures,22618183.88,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,61,reported,Net Income (Loss),-1360242.32,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,65,reported,Transfers In (Out),1360242.32,University auxiliary athletics only
+2019,fund_2019,33,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,IV,70,reported,Fund Balance Addition (Deduction),0.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,32,reported,Room and Apartment Rentals,0.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,33,reported,Food Sales,0.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,34,reported,Other,4830383.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,35,reported,Commissions & Royalties,304790.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,36,reported,Private Gifts,2554663.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,37,reported,Club Memberships,0.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,38,reported,Tuition and Fees Allocated,8711719.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,39,reported,Total Revenues,16401556.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,44,reported,Cost of Goods Sold,0.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,45,reported,Salary,7363466.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,46,reported,Wages,759069.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,47,reported,Fringe Benefits,2295598.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,48,reported,Compensated Absences,-34453.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,49,reported,Travel Expenses,1871501.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,50,reported,Contractual Services,9011810.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,51,reported,Commodities,1547706.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,52,reported,Capital Non Equipment,29614.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,53,reported,Total Expenditures,22844312.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,56,reported,Net Income (Loss),-6442756.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,60,reported,Transfers In (Out),6477209.0,University auxiliary athletics only
+2021,fund_2021,36,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,IV,66,reported,Fund Balance Addition (Deduction),34453.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,33,revenue,Room and Apartment Rentals,0.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,34,revenue,Food Sales,0.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,35,revenue,Other,8250034.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,36,revenue,Commissions & Royalties,555788.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,37,revenue,Private Gifts,4217910.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,38,revenue,Club Memberships,0.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,39,revenue,Tuition and Fees Allocated,9372477.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,40,revenue,Total Revenues,22396209.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,45,expense,Cost of Goods Sold,0.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,46,expense,Salary,7663918.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,47,expense,Wages,895948.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,48,expense,Fringe Benefits,2276742.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,49,expense,Compensated Absences,0.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,50,expense,Travel Expenses,2839791.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,51,expense,Contractual Services,9965750.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,52,expense,Commodities,1876123.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,53,expense,Capital Non Equipment,15384.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,54,expense,Total Expenditures,25533655.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,57,expense,Net Income (Loss),-3137447.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,62,transfer,Mandatory Transfers In,3137447.0,University auxiliary athletics only
+2022,fund_2022,28,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,IV,64,transfer,Fund Balance Addition (Deduction),-0.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,32,revenue,Room and Apartment Rentals,0.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,33,revenue,Food Sales,0.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,34,revenue,Other,9633450.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,35,revenue,Commissions & Royalties,604243.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,36,revenue,Private Gifts,4125647.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,37,revenue,Club Memberships,0.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,38,revenue,Tuition and Fees Allocated,10068914.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,39,revenue,Total Revenues,24432254.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,44,expense,Cost of Goods Sold,0.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,45,expense,Salary,8389614.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,46,expense,Wages,1309936.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,47,expense,Fringe Benefits,2505763.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,48,expense,Travel Expenses,3472337.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,49,expense,Contractual Services,9722988.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,50,expense,Commodities,2063819.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,51,expense,Capital Non Equipment,131682.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,52,expense,Total Expenditures,27596138.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,55,expense,Net Income (Loss),-3163884.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,60,transfer,Mandatory Transfers In,3163884.0,University auxiliary athletics only
+2023,fund_2023,34,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,IV,62,transfer,Fund Balance Addition (Deduction),0.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,27,revenue,Room and Apartment Rentals,0.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,28,revenue,Food Sales,0.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,29,revenue,Other,9108557.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,30,revenue,Commissions & Royalties,564907.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,31,revenue,Private Gifts,4057769.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,32,revenue,Club Memberships,0.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,33,revenue,Tuition and Fees Allocated,10065476.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,34,revenue,Total Revenues,23796708.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,36,expense,Cost of Goods Sold,0.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,37,expense,Salary,8844187.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,38,expense,Wages,1210340.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,39,expense,Fringe Benefits,2589503.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,40,expense,Travel Expenses,3336491.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,41,expense,Contractual Services,9777506.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,42,expense,Commodities,2165085.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,43,expense,Capital Non Equipment,80751.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,44,expense,Total Expenditures,28003864.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,47,expense,Net Income (Loss),-4207156.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,49,expense,Mandatory Transfers In,4207156.0,University auxiliary athletics only
+2024,fund_2024,29,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,IV,50,expense,Fund Balance Addition (Deduction),0.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,31,revenue,Room and Apartment Rentals,0.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,32,revenue,Food Sales,0.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,33,revenue,Other,10793464.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,34,revenue,Commissions & Royalties,638520.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,35,revenue,Private Gifts,3707373.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,36,revenue,Club Memberships,0.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,37,revenue,Tuition and Fees Allocated,10069336.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,38,revenue,Total Revenues,25208693.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,42,expense,Cost of Goods Sold,0.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,43,expense,Salary,9800683.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,44,expense,Wages,1414330.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,45,expense,Fringe Benefits,2867828.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,46,expense,Travel Expenses,3924742.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,47,expense,Contractual Services,11122604.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,48,expense,Commodities,2583285.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,49,expense,Capital Non Equipment,22828.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,50,expense,Total Expenditures,31736301.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,53,expense,Net Income (Loss),-6527608.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,57,transfer,Mandatory Transfers In,6527608.0,University auxiliary athletics only
+2025,fund_2025,34,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,IV,59,transfer,Fund Balance Addition (Deduction),0.0,University auxiliary athletics only
