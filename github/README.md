@@ -10,14 +10,16 @@ USM-only comparisons for FY2019, FY2021 and FY2022–FY2025. The report explains
 - `results/USM_report.html` is the reader-facing report.
 - `results/USM_source_guide.html` traces report figures to PDF pages, rows and columns, with formulas for calculations. It does not trace every figure in every original PDF.
 - `results/reading.css` and `results/reading.js` provide shared styling, search, navigation and print behavior. Keep these beside the HTML files.
-- `data/report_tables.csv` contains every displayed main-report table cell, including rounded amounts and percentage shares. Values are display strings, not a new accounting dataset.
+- `data/report_tables.csv` contains the displayed financial table cells, including rounded amounts and percentage shares. Values are display strings, not a new accounting dataset.
+- `data/athletics_season_comparison.csv` contains the 70 displayed sports records: ten sports across 2019–2025, with official season labels, source URLs, retrieval dates and source-page hashes.
 - `data/university.csv`, `athletics_auxiliary.csv` and `transfers.csv` contain the original-precision input rows cited in the source guide. They are report-specific subsets, not the complete analysis datasets.
 - `data/enrollment.csv` contains the enrollment inputs and the verified FY2023 athlete count.
-- `usm_sources/` contains the 13 original PDFs cited by the report. `sources.csv` records their URLs and SHA-256 hashes. These PDFs are unchanged and contain more detail than the presentation uses.
+- `usm_sources/` contains the 13 original financial, enrollment and EADA PDFs used by the report and guide. `sources.csv` records their URLs and SHA-256 hashes. The PDFs are unchanged and contain more detail than the presentation uses.
 
 ## Reading the numbers
 
 - Financial years end June 30. Figures are actual reported results in nominal dollars, not planned budgets or inflation-adjusted amounts.
+- The displayed sports table covers every season from 2019 through 2025, separately from financial years. Fall sports use the fall year; basketball and tennis use the year the season ends. Soccer and volleyball’s 2020 column uses the 2020–21 COVID season. Full-season records include postseason. Spending and performance together do not establish causation.
 - Current-fund totals are not the university's complete capital, debt or consolidated financial statements.
 - Athletics is already part of university spending. All-current-fund athletics, auxiliary athletics and EADA are different, overlapping measures. Do not add or mix them.
 - The athletics funding schedule combines tuition and fees. It does not separate their amounts or identify the original source of every university transfer.
