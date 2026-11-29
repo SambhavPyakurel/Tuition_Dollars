@@ -1,0 +1,12 @@
+# Only the publication package and these root instructions belong in Git.
+/*
+!/.gitignore
+!/README.md
+!/github/
+
+# Never publish local analysis or authoring tools.
+/private_analysis/
+**/__pycache__/
+**/*.pyc
+**/.DS_Store
+**/Thumbs.db

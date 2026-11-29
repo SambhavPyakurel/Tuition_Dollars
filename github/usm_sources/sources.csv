@@ -1,10 +1,8 @@
 source_id,url,file,sha256,retrieved_date
 fund_2022,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,usm_sources/fund_2022.pdf,979091d037d90aa60bf1cf71c2081d82632b1939bc6cb47d1b8b6f57df4a88cc,2026-11-27
 fund_2024,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,usm_sources/fund_2024.pdf,80431d639a57555ddbb916fe224b3299d2ba5f709c08cd6ad6cc0b5b784f354a,2026-11-27
-foundation_2025,https://www.usmfoundation.com/s/1149/images/editor_documents/2025-26/fy2025_usmf_signed_report_and_fs.pdf,usm_sources/foundation_2025.pdf,443f90dd3525849a25b2f713f5075ed29e32e04eda15f350e3d3c0ed324cad65,2026-11-27
 fund_2023,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,usm_sources/fund_2023.pdf,88ee5b68096ecde5ba98f55f2aae087c5bfc2cdc2394d90fc936387f8a1d9792,2026-11-27
 fund_2025,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,usm_sources/fund_2025.pdf,f815d02d4e13152512d485fcada22e4eba0590378bcc7cfb934d471fecf828d7,2026-11-27
-financial_2023,https://www.usm.edu/controller/_files/_financials/fy2023_financial_statement_unaudited.pdf,usm_sources/financial_2023.pdf,03a6bec2b4965b87cccabf1f054b5bc8b865532d3410e15241cefa0b686f1cfa,2026-11-27
 fund_2019,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,usm_sources/fund_2019.pdf,448172f3b6c855b05cdfa805886be347a5adacf065efd7a7ab494df712abacf1,2026-11-28
 fund_2021,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,usm_sources/fund_2021.pdf,f0320577df2ba26ea93c174360da9a1ab34bbc2e0f20639ece61463daefb669d,2026-11-28
 cds_2018,https://www.usm.edu/institutional-research/common_data_sets_2018_2019.pdf,usm_sources/cds_2018.pdf,c2f100625098101d972a2c88c79b9f5f9aaf0ea3b9e10be42f33d208a65000ec,2026-11-28

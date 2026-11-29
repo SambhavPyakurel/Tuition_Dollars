@@ -1,0 +1,13 @@
+fiscal_year,source_id,source_pdf_page,source_url,basis,currency,schedule,source_line,line_item,general_fund,auxiliary_fund,designated_fund,restricted_fund,loan_fund,endowment_fund,unexpended_plant,renewals_replacements,retirement_indebtedness,investment_in_plant
+2019,fund_2019,101,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,XIII,29,Athletic Operations Subsidy,2253000.0,-2253000.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2019,fund_2019,101,https://www.usm.edu/controller/_files/_financials/fy19_ye_summary.pdf,actual,USD,XIII,30,Athletic Tuition Waivers,232688.0,-232688.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2021,fund_2021,109,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,XIII,29,Athletic Operations Subsidy,3092935.0,-3092935.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2021,fund_2021,109,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy21.pdf,actual,USD,XIII,30,Athletic Tuition Waivers,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2022,fund_2022,105,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,XIII,25,Athletic Operations Subsidy,4610301.0,-4610301.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2022,fund_2022,105,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy22.pdf,actual,USD,XIII,26,Athletic Tuition Waivers,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2023,fund_2023,110,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,XIII,25,Athletic Operations Subsidy,4931545.0,-4931545.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2023,fund_2023,110,https://www.usm.edu/controller/_files/_financials/fund_statements_for_printing_fy23.pdf,actual,USD,XIII,26,Athletic Tuition Waivers,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2024,fund_2024,101,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,XIII,23,Athletic Operations Subsidy,3466613.0,-3466613.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2024,fund_2024,101,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy24.pdf,actual,USD,XIII,24,Athletic Tuition Waivers,148756.0,-148756.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2025,fund_2025,107,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,XIII,26,Athletic Operations Subsidy,1878329.0,-1878329.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2025,fund_2025,107,https://www.usm.edu/controller/_files/_financials/fund_schedules_for_printing_fy25.pdf,actual,USD,XIII,27,Athletic Tuition Waivers,1879596.0,-1879596.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
