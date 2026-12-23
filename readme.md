@@ -1,6 +1,6 @@
-# Southern Miss: where the money comes from and goes
+# Southern Miss Athletics: Analysis
 
-[Read the report]([https://github/results/USM_report.html](https://sambhavpyakurel.github.io/Tuition_Dollars/github/results/USM_report.html)) · [Check its sources]([https://github/results/USM_source_guide.html](https://sambhavpyakurel.github.io/Tuition_Dollars/github/results/USM_source_guide.html))
+[Read the report](https://sambhavpyakurel.github.io/Tuition_Dollars/github/results/USM_report.html) · [Check its sources](https://sambhavpyakurel.github.io/Tuition_Dollars/github/results/USM_source_guide.html)
 
 USM-only comparisons for FY2019, FY2021 and FY2022–FY2025. The report explains overall university income and spending, with more detail on athletics. It uses USM's own reports, not Knight-Newhouse data.
 
